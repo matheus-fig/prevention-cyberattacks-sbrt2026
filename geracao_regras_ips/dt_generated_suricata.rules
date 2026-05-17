@@ -1,0 +1,20 @@
+# Auto-generated Suricata rules from Decision Tree leaves
+# DROP/ALERT policy based on leaf purity and local FP
+
+alert tcp any any -> any any (msg:"DT-generated ALERT leaf 19 purity 0.9999"; classtype:attempted-dos; sid:1000001; rev:1;)
+alert tcp any any -> any any (msg:"DT-generated ALERT leaf 16 purity 0.9984"; classtype:attempted-dos; sid:1000002; rev:1;)
+alert tcp any any -> any any (msg:"DT-generated ALERT leaf 46 purity 0.9981"; flags:AP; classtype:attempted-dos; sid:1000003; rev:1;)
+alert tcp any any -> any any (msg:"DT-generated ALERT leaf 47 purity 0.9971"; flags:AP; classtype:attempted-dos; sid:1000004; rev:1;)
+alert udp any any -> any any (msg:"DT-generated ALERT leaf 8 purity 0.9927"; classtype:attempted-dos; sid:1000005; rev:1;)
+alert tcp any any -> any 443 (msg:"DT-generated ALERT leaf 22 purity 0.9914"; classtype:attempted-dos; sid:1000006; rev:1;)
+drop tcp any any -> any any (msg:"DT-generated DROP leaf 35 purity 1.0000"; flags:AF; classtype:attempted-dos; sid:1000007; rev:1;)
+drop tcp any any -> any any (msg:"DT-generated DROP leaf 26 purity 1.0000"; flags:S; classtype:attempted-dos; sid:1000008; rev:1;)
+drop tcp any any -> any any (msg:"DT-generated DROP leaf 24 purity 1.0000"; flags:F; classtype:attempted-dos; sid:1000009; rev:1;)
+drop tcp any any -> any any (msg:"DT-generated DROP leaf 17 purity 1.0000"; flags:R; classtype:attempted-dos; sid:1000010; rev:1;)
+drop tcp any any -> any any (msg:"DT-generated DROP leaf 42 purity 1.0000"; flags:AS; classtype:attempted-dos; sid:1000011; rev:1;)
+drop tcp any any -> any any (msg:"DT-generated DROP leaf 40 purity 1.0000"; flags:AR; classtype:attempted-dos; sid:1000012; rev:1;)
+drop tcp any any -> any 443 (msg:"DT-generated DROP leaf 23 purity 1.0000"; flags:R; classtype:attempted-dos; sid:1000013; rev:1;)
+drop tcp any any -> any any (msg:"DT-generated DROP leaf 38 purity 1.0000"; flags:AF; classtype:attempted-dos; sid:1000014; rev:1;)
+drop icmp any any -> any any (msg:"DT-generated DROP leaf 10 purity 1.0000"; classtype:attempted-dos; sid:1000015; rev:1;)
+drop tcp any any -> any 443 (msg:"DT-generated DROP leaf 27 purity 1.0000"; flags:S; classtype:attempted-dos; sid:1000016; rev:1;)
+drop tcp any any -> any any (msg:"DT-generated DROP leaf 20 purity 0.9996"; flags:R; classtype:attempted-dos; sid:1000017; rev:1;)

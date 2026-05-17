@@ -1,0 +1,16 @@
+# Refined Suricata rules from DT leaves
+# DROP/ALERT based on purity, FP, support and semantic convertibility
+
+alert tcp any any -> any any (msg:"DT-generated ALERT leaf 19 purity 0.9999"; app-layer-protocol:http; classtype:attempted-dos; sid:2000001; rev:1;)
+alert tcp any any -> any any (msg:"DT-generated ALERT leaf 46 purity 0.9981"; flags:AP; classtype:attempted-dos; sid:2000003; rev:1;)
+alert tcp any any -> any any (msg:"DT-generated ALERT leaf 47 purity 0.9971"; flags:AP; app-layer-protocol:http; classtype:attempted-dos; sid:2000004; rev:1;)
+alert tcp any any -> any 443 (msg:"DT-generated ALERT leaf 22 purity 0.9914"; classtype:attempted-dos; sid:2000006; rev:1;)
+alert tcp any any -> any any (msg:"DT-generated ALERT leaf 26 purity 1.0000"; flags:S; classtype:attempted-dos; sid:2000008; rev:1;)
+alert tcp any any -> any any (msg:"DT-generated ALERT leaf 24 purity 1.0000"; flags:F; classtype:attempted-dos; sid:2000009; rev:1;)
+alert tcp any any -> any any (msg:"DT-generated ALERT leaf 17 purity 1.0000"; flags:R; classtype:attempted-dos; sid:2000010; rev:1;)
+drop tcp any any -> any any (msg:"DT-generated DROP leaf 42 purity 1.0000"; flags:AS; classtype:attempted-dos; sid:2000011; rev:1;)
+drop tcp any any -> any any (msg:"DT-generated DROP leaf 40 purity 1.0000"; flags:AR; classtype:attempted-dos; sid:2000012; rev:1;)
+drop tcp any any -> any 443 (msg:"DT-generated DROP leaf 23 purity 1.0000"; flags:R; classtype:attempted-dos; sid:2000013; rev:1;)
+alert tcp any any -> any any (msg:"DT-generated ALERT leaf 38 purity 1.0000"; flags:AF; app-layer-protocol:http; classtype:attempted-dos; sid:2000014; rev:1;)
+drop tcp any any -> any 443 (msg:"DT-generated DROP leaf 27 purity 1.0000"; flags:S; classtype:attempted-dos; sid:2000016; rev:1;)
+alert tcp any any -> any any (msg:"DT-generated ALERT leaf 20 purity 0.9996"; flags:R; app-layer-protocol:http; classtype:attempted-dos; sid:2000017; rev:1;)
